@@ -1,0 +1,62 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.FAQ summary{
+   border-bottom: 2px solid gray;
+   list-style: none;
+   cursor: pointer;
+   
+  
+}
+.FAQ summary:hover{
+   border-bottom: 0;
+  
+  
+}
+.FAQ details:hover{
+  border-bottom: 2px solid gray;
+    
+}
+
+.container-fluid .content p:hover, .para p:hover {
+    color: cadetblue !important;
+
+}
+
+.card:hover, .col-12:hover{
+    box-shadow: 0 20px 60px rgba(0,0,0,0.35) !important;
+
+}
+
+.social:hover{
+    border: 3px solid #0066FF;
+}
+
+
+@media screen and (max-width: 1433px) {
+    .content{
+         width: auto !important;
+    }
+}
+
+@media screen and (max-width:907px) {
+    .hero-img{
+        width: 900px;
+    }
+    
+}
+
+@media screen and (max-width:868px){
+    .my-heading{
+        font-size: 40px !important;
+    }
+    
+    .container-fluid .content p{
+        width: 100% !important;
+
+
+    }
+}
